@@ -1,4 +1,6 @@
 # Investment Forecasting & Opportunity Cost Calculator
+https://alexemmanuel.github.io/IFOCCALCULATOR/
+
 
 A quantitative wealth forecasting and financial decision engine built with **React 19**, **TypeScript**, **Vite**, and **Tailwind CSS**. It combines multi-horizon Monte Carlo simulations, epistemic uncertainty modeling (including African market tiers), withdrawal opportunity cost analysis, and long-horizon terminal wealth stability analysis up to 200 years.
 
