@@ -2,7 +2,7 @@
 
 Interactive **Investment Forecasting & Opportunity Cost Calculator** deployed on GitHub Pages.
 
-- **Live Demo:** https://alexemmanuel.github.io/IFOCCALCULATOR/
+- **Live site:** https://alexemmanuel.github.io/IFOCCALCULATOR/
 - **Stack:** TypeScript, HTML/CSS
 
 ## What It Does
