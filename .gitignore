@@ -6,3 +6,20 @@ coverage/
 *.log
 .env*
 !.env.example
+
+# Exclude private screenshots, test captures, and ad-hoc analysis files
+.aistudio/
+screenshots/
+test-results/
+playwright-report/
+tmp/
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.webp
+*.bmp
+*.tiff
+*.pdf
+!public/**
+!src/assets/**
