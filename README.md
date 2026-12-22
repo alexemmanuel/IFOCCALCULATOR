@@ -1,3 +1,17 @@
+# IFOCCALCULATOR
+
+Interactive **Investment Forecasting & Opportunity Cost Calculator** deployed on GitHub Pages.
+
+- **Live Demo:** https://alexemmanuel.github.io/IFOCCALCULATOR/
+- **Stack:** TypeScript, HTML/CSS
+
+## What It Does
+- Models projected investment outcomes from user-supplied inputs.
+- Highlights opportunity cost so you can weigh competing allocations side by side.
+- Runs client-side in the browser with no backend required.
+
+
+
 # Investment Forecasting & Opportunity Cost Calculator
 https://alexemmanuel.github.io/IFOCCALCULATOR/
 
